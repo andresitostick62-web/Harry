@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Visual - Portafolio Exclusivo de Belleza</title>
+    <style>
+/* ==========================
+   VARIABLES
+========================== */
+
+:root{
+    --bg:#fbf9f6;
+    --white:#ffffff;
+    --text:#1c1612;
+    --text-light:#6d5f55;
+    --gold:#b89068;
+    --gold-soft:#d8b89a;
+    --border:#e8ddd2;
+    --shadow:0 8px 25px rgba(0,0,0,.05);
+    --radius:16px;
+}
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Poppins',sans-serif;
+    line-height:1.7;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   TÍTULOS
+========================== */
+
+h1,h2,h3,h4{
+    font-family:'Playfair Display',serif;
+    font-weight:400;
+    color:var(--text);
+}
+
+/* ==========================
+   ENLACES
+========================== */
+
+a{
+    text-decoration:none;
+    color:inherit;
+    transition:.3s;
+}
+
+/* ==========================
+   IMÁGENES
+========================== */
+
+img{
+    display:block;
+    max-width:100%;
+    height:auto;
+}
+
+/* ==========================
+   CONTENEDOR
+========================== */
+
+.container{
+    width:min(1200px,92%);
+    margin:auto;
+    padding:5rem 0;
+}
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    background: var(--white);
+    padding: 4rem 2rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 12px rgba(0,0,0,.03);
+}
+
+header h1{
+    font-size: clamp(2.2rem,5vw,3.5rem);
+    font-weight: 600;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-bottom: .6rem;
+}
+
+header p{
+    font-family:'Poppins',sans-serif;
+    font-size:.9rem;
+    text-transform:uppercase;
+    letter-spacing:4px;
+    color:var(--gold);
+}        }
+
+        .intro-section {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 5rem auto;
+        }
+
+        .intro-section h2 {
+            font-size: 2.6rem;
+            font-weight: 300;
+            font-style: italic;
+            color: #261f1a;
+            margin-bottom: 1.5rem;
+        }
+
+        .intro-section p {
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 1.05rem;
+            color: #615349;
+        }
+
+        .portfolio-grid {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 30px;
+        }
+
+        .portfolio-item {
+            width: 50%;
+            background-color: #ffffff;
+            border: 1px solid #eae1d8;
+            padding: 20px;
+            vertical-align: top;
+            box-shadow: 0 4px 15px rgba(28, 22, 18, 0.02);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(28, 22, 18, 0.06);
+        }
+
+        .image-container {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f5f0eb;
+            margin-bottom: 20px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .portfolio-item:hover .image-container img {
+            transform: scale(1.02);
+        }
+
+        .info-container {
+            text-align: left;
+            padding: 5px 10px;
+        }
+
+        .item-title {
+            font-size: 1.3rem;
+            font-weight: 400;
+            color: #111111;
+            margin-bottom: 6px;
+            letter-spacing: 0.5px;
+        }
+
+        .item-tag {
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #bfa38f;
+            font-weight: 600;
+        }
+
+        .item-description {
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 0.9rem;
+            color: #706256;
+            margin-top: 8px;
+            line-height: 1.5;
+        }
+
+        footer {
+            background-color: #ffffff;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            padding: 4rem 2rem;
+            color: #a6978c;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            border-top: 1px solid #eae1d8;
+            margin-top: 6rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Studio Visual</h1>
+        <p>Alta Peluquería & Galería Editorial</p>
+    </header>
+
+    <div class="container">
+        <section class="intro-section">
+            <h2>El Arte de la Transformación Capilar</h2>
+            <p>Una curaduría exclusiva que reúne solo los acabados perfectos. Técnicas avanzadas de diseño de corte, colorimetría tridimensional y texturas impecables adaptadas para el portafolio profesional.</p>
+        </section>
+
+        <div class="portfolio-grid">
+            <tr>
+                <!-- Foto 1: Ondas Cobrizas -->
+                <td class="portfolio-item">
+                    <div class="image-container">
+                        <img src="imagenes/141663.png" alt="Ondas Voluminosas en Capas">
+                    </div>
+                    <div class="info-container">
+                        <span class="item-tag">Diseño de Corte & Brillo</span>
+                        <h3 class="item-title">Ondas Voluminosas en Capas</h3>
+                        <p class="item-description">Corte estructural con movimiento orgánico y degradación perfecta. Resalta tonos cálidos y destellos cobrizos bajo iluminación de estudio.</p>
+                    </div>
+                </td>
+                
+                <!-- Foto 2: Balayage Rubio -->
+                <td class="portfolio-item">
+                    <div class="image-container">
+                        <img src="imagenes/141662.png" alt="Balayage Tridimensional">
+                    </div>
+                    <div class="info-container">
+                        <span class="item-tag">Colorimetría Avanzada</span>
+                        <h3 class="item-title">Balayage Tridimensional</h3>
+                        <p class="item-description">Difuminación experta con transiciones suaves desde la raíz. Contraste de matices fríos y cálidos para crear una profundidad única en capas largas.</p>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <!-- Foto 3: Rubio Liso Platinado -->
+                <td class="portfolio-item">
+                    <div class="image-container">
+                        <img src="imagenes/141661.png" alt="Liso Espejo Rubio Platinado">
+                    </div>
+                    <div class="info-container">
+                        <span class="item-tag">Alisado & Luminosidad</span>
+                        <h3 class="item-title">Liso Espejo Platinado</h3>
+                        <p class="item-description">Alineación capilar perfecta con efecto reflejo de alta definición. Rubios claros completamente limpios y pulidos sin imperfecciones de fondo.</p>
+                    </div>
+                </td>
+                
+                <!-- Foto 4: Rojo Borgoña Vibrante -->
+                <td class="portfolio-item">
+                    <div class="image-container">
+                        <img src="imagenes/141660.png" alt="Rojo Borgoña Vibrante">
+                    </div>
+                    <div class="info-container">
+                        <span class="item-tag">Sellado de Color</span>
+                        <h3 class="item-title">Rojo Borgoña Vibrante</h3>
+                        <p class="item-description">Saturación uniforme de raíz a puntas. Un tono profundo, audaz y con un pulido simétrico que denota un sellado de cutícula de nivel profesional.</p>
+                    </div>
+                </td>
+            </tr>
+            <!-- Foto nueva -->
+<td class="portfolio-item">
+    <div class="image-container">
+        <img src="imagenes/141703.jpg" alt="Cabello profesional" loading="lazy">
+    </div>
+    <div class="info-container">
+        <span class="item-tag">Color Premium</span>
+        <h3 class="item-title">Rubio Perlado</h3>
+        <p class="item-description">Color de alta precisión con brillo intenso y acabado profesional.</p>
+    </div>
+</td>
+
+<td class="portfolio-item">
+    <div class="image-container">
+        <img src="imagenes/141704.jpg" alt="Cabello profesional" loading="lazy">
+    </div>
+    <div class="info-container">
+        <span class="item-tag">Liso Espejo</span>
+        <h3 class="item-title">Alisado Perfecto</h3>
+        <p class="item-description">Cabello sedoso con un efecto espejo y movimiento natural.</p>
+    </div>
+</td>
+
+<td class="portfolio-item">
+    <div class="image-container">
+        <img src="imagenes/141705.jpg" alt="Cabello profesional" loading="lazy">
+    </div>
+    <div class="info-container">
+        <span class="item-tag">Peinado</span>
+        <h3 class="item-title">Coleta Elegante</h3>
+        <p class="item-description">Peinado limpio con acabado brillante para cualquier ocasión.</p>
+    </div>
+</td>
+
+<td class="portfolio-item">
+    <div class="image-container">
+        <img src="imagenes/141706.jpg" alt="Cabello profesional" loading="lazy">
+    </div>
+    <div class="info-container">
+        <span class="item-tag">Balayage</span>
+        <h3 class="item-title">Rubio Beige</h3>
+        <p class="item-description">Transiciones suaves y luminosas para un acabado sofisticado.</p>
+    </div>
+</td>
+
+<td class="portfolio-item">
+    <div class="image-container">
+        <img src="imagenes/141707.jpg" alt="Cabello profesional" loading="lazy">
+    </div>
+    <div class="info-container">
+        <span class="item-tag">Color</span>
+        <h3 class="item-title">Rubio Natural</h3>
+        <p class="item-description">Tonos equilibrados con brillo uniforme y máxima suavidad.</p>
+    </div>
+</td>
+
+<td class="portfolio-item">
+    <div class="image-container">
+        <img src="imagenes/141708.jpg" alt="Cabello profesional" loading="lazy">
+    </div>
+    <div class="info-container">
+        <span class="item-tag">Ondas</span>
+        <h3 class="item-title">Ondas Glam</h3>
+        <p class="item-description">Movimiento definido con reflejos que aportan profundidad.</p>
+    </div>
+</td>
+
+<td class="portfolio-item">
+    <div class="image-container">
+        <img src="imagenes/141709.jpg" alt="Cabello profesional" loading="lazy">
+    </div>
+    <div class="info-container">
+        <span class="item-tag">Trenzado</span>
+        <h3 class="item-title">Trenzas Creativas</h3>
+        <p class="item-description">Diseño moderno con detalles decorativos y acabado impecable.</p>
+    </div>
+</td>
+
+<td class="portfolio-item">
+    <div class="image-container">
+        <img src="imagenes/141710.jpg" alt="Cabello profesional" loading="lazy">
+    </div>
+    <div class="info-container">
+        <span class="item-tag">Color Fantasía</span>
+        <h3 class="item-title">Lavanda Elegante</h3>
+        <p class="item-description">Mezcla de tonos fríos con brillo intenso para un look exclusivo.</p>
+    </div>
+</td>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Studio Visual. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
